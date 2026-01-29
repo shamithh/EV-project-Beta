@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+joblib
+tensorflow
+numpy
+pandas
+scikit-learn
+python-multipart
